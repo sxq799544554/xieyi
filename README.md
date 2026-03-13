@@ -1,39 +1,106 @@
-**Web Agent 隐私权政策**
+# Web Agent Privacy Policy
 
-最后更新日期：2026 年 3 月 6 日
+**Last Updated:** March 6, 2026
 
-**概述**
+## Overview
 
-Web Agent 是一款浏览器自动化扩展，帮助用户通过自然语言指令自动执行网页操作。我们高度重视用户隐私，本政策说明扩展如何处理数据。
+Web Agent is a browser automation extension that enables users to perform web actions through natural language instructions.
 
-**数据收集与使用**
+We take user privacy seriously. This Privacy Policy explains how Web Agent handles data and what information may be processed when you use the extension.
 
-本扩展不会主动收集、存储或出售任何用户个人信息。
+Web Agent is designed with a **client-side architecture**. The extension itself does **not operate any backend servers** and does **not collect or store user data**. Any data processing occurs only between your browser and the AI service provider you configure.
 
-当用户主动发起操作指令时，以下数据会被发送至用户自行配置的 AI 服务提供商（如 OpenAI、Anthropic 或用户自定义端点）以完成自动化任务：
+---
 
-- 当前页面的 URL 和标题
-- 当前页面的表单元素信息（如输入框标签、按钮文字）
-- 用户输入的操作指令
-- 用户主动上传的附件内容
+## Data Collection and Use
 
-上述数据仅在用户主动触发操作时发送，扩展不会在后台自动采集或传输任何数据。
+The extension **does not actively collect, store, sell, or share any personal information**.
 
-**数据存储**
+When you **voluntarily initiate an automation task**, the following information may be sent to the AI service provider configured by you (such as OpenAI, Anthropic, or a custom API endpoint) in order to complete the requested automation task:
 
-用户的 LLM 配置（AI 提供商类型、API Key、模型名称）仅存储在浏览器本地（chrome.storage.local），不会上传至开发者或任何第三方服务器。
+- The URL and title of the current webpage  
+- Page element metadata (such as input field labels, button text, and other UI elements required for automation)  
+- The natural language instruction you provide  
+- Any files or attachments that you explicitly upload  
 
-**第三方服务**
+This information is transmitted **only when you explicitly trigger an action**. The extension does **not automatically collect or transmit data in the background**.
 
-本扩展依赖用户自行配置的第三方 AI API 服务。这些服务对其接收的数据有各自的隐私政策，建议用户查阅相应服务商的隐私条款：
+The data is used **solely for generating automation instructions via the AI service provider** you selected.
 
-- OpenAI: https://openai.com/privacy
-- Anthropic: https://www.anthropic.com/privacy
+---
 
-**开发者不收集数据**
+## Local Data Storage
 
-开发者不运营任何后端服务器，不收集、不存储、不共享任何用户数据。所有数据处理均在用户浏览器本地与用户自行选择的 AI 服务之间直接完成。
+Your AI configuration settings are stored **locally within your browser** using the browser's local storage APIs (such as `chrome.storage.local`).
 
-**联系方式**
+This may include:
 
-如对本隐私政策有疑问，请通过 [799544554@qq.com] 联系我们。
+- AI provider type  
+- API endpoint  
+- API key  
+- Model name  
+
+These settings:
+
+- Are stored **only on your local device**
+- Are **not transmitted to the extension developer**
+- Are **not synchronized to any external server**
+
+You may remove this data at any time by clearing your browser storage or uninstalling the extension.
+
+---
+
+## Third-Party AI Services
+
+Web Agent relies on **AI services that you configure yourself**. When you initiate an automation task, relevant data is sent directly from your browser to the configured AI API endpoint.
+
+These third-party services process data according to **their own privacy policies**, which may differ from this policy.
+
+Examples include:
+
+- OpenAI: https://openai.com/privacy  
+- Anthropic: https://www.anthropic.com/privacy  
+
+We recommend reviewing the privacy policies of any AI service provider you choose to use.
+
+---
+
+## No Developer Data Collection
+
+The developers of Web Agent:
+
+- Do **not operate any backend servers**
+- Do **not collect or store user data**
+- Do **not track user activity**
+- Do **not include analytics, telemetry, or tracking code**
+
+All automation processing happens **locally in your browser** and through the **AI provider that you explicitly configure**.
+
+---
+
+## User Responsibility
+
+Because the extension may send webpage content to an AI service provider when you initiate a task, users should avoid running automation tasks on pages containing **sensitive information**, including but not limited to:
+
+- Personal identifiable information (PII)
+- Financial information
+- Medical records
+- Confidential business data
+
+The extension does **not guarantee automatic removal of sensitive information** from webpage content before it is sent to the configured AI service.
+
+---
+
+## Changes to This Policy
+
+We may update this Privacy Policy from time to time. When updates occur, the **"Last Updated"** date at the top of this document will be revised.
+
+Continued use of the extension after updates constitutes acceptance of the updated policy.
+
+---
+
+## Contact
+
+If you have any questions about this Privacy Policy, please contact us at:
+
+**Email:** 799544554@qq.com
